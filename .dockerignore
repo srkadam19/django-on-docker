@@ -1,0 +1,36 @@
+# Python bytecode cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Local virtual environments
+env/
+venv/
+app/env/
+
+# Environment variables and secret configurations
+.env
+.env.dev
+.env.*
+
+# Database files
+db.sqlite3
+
+# Version control and Git metadata
+.git/
+.gitignore
+
+# OS-specific files and temp artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Ignore Docker control files themselves if not needed in context
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Editor-specific files
+.vscode/
+*.swp
